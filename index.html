@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Master | Card Game</title>
+    <link rel="shortcut icon" href="card-games.png" type="image/x-icon">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Animation -->
+    <div class="bg-circles">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <div class="container">
+
+        <!-- SETUP SCREEN -->
+        <div class="screen active" id="setupScreen">
+            <div class="glass-panel setup-container">
+                <h1 class="game-logo">MEMORY<br>MASTER</h1>
+                <p class="subtitle">Train your brain in style</p>
+
+                <div class="form-group">
+                    <label>Player Name</label>
+                    <input type="text" id="playerName" class="input-field" placeholder="Enter your name"
+                        autocomplete="off">
+                </div>
+
+                <div class="form-group">
+                    <label>Difficulty</label>
+                    <div class="options-grid" style="grid-template-columns: repeat(3, 1fr);">
+                        <div class="option-card">
+                            <input type="radio" name="difficulty" id="diff2" value="2">
+                            <label for="diff2">
+                                <i class="fas fa-th-large"></i>
+                                <span>2x2</span>
+                            </label>
+                        </div>
+                        <div class="option-card">
+                            <input type="radio" name="difficulty" id="diff12" value="12">
+                            <label for="diff12">
+                                <i class="fas fa-th"></i>
+                                <span>4x3</span>
+                            </label>
+                        </div>
+                        <div class="option-card">
+                            <input type="radio" name="difficulty" id="diff4" value="4" checked>
+                            <label for="diff4">
+                                <i class="fas fa-th-large"></i>
+                                <span>4x4</span>
+                            </label>
+                        </div>
+                        <div class="option-card">
+                            <input type="radio" name="difficulty" id="diff20" value="20">
+                            <label for="diff20">
+                                <i class="fas fa-th"></i>
+                                <span>5x4</span>
+                            </label>
+                        </div>
+                        <div class="option-card">
+                            <input type="radio" name="difficulty" id="diff6" value="6">
+                            <label for="diff6">
+                                <i class="fas fa-th"></i>
+                                <span>6x6</span>
+                            </label>
+                        </div>
+                        <div class="option-card">
+                            <input type="radio" name="difficulty" id="diff8" value="8">
+                            <label for="diff8">
+                                <i class="fas fa-border-all"></i>
+                                <span>8x8</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Theme</label>
+                    <div class="options-grid">
+                        <div class="option-card">
+                            <input type="radio" name="theme" id="themeClassic" value="classic" checked>
+                            <label for="themeClassic">
+                                <i class="fas fa-star"></i>
+                                <span>Classic</span>
+                            </label>
+                        </div>
+                        <div class="option-card">
+                            <input type="radio" name="theme" id="themeAnimals" value="animals">
+                            <label for="themeAnimals">
+                                <i class="fas fa-paw"></i>
+                                <span>Animals</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="startGameBtn" class="btn-primary">Start Game</button>
+            </div>
+        </div>
+
+        <!-- GAME SCREEN -->
+        <div class="screen" id="gameScreen">
+            <div class="game-header glass-panel">
+                <div class="player-info">
+                    <div class="avatar" id="avatarLetter">A</div>
+                    <div>
+                        <div class="stat-label">Player</div>
+                        <div class="stat-value" id="displayPlayerName">Player</div>
+                    </div>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <span class="stat-label">Time</span>
+                        <span class="stat-value" id="timer">0:00</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Moves</span>
+                        <span class="stat-value" id="moves">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value" id="score">0</span>
+                    </div>
+                </div>
+
+                <div class="game-controls">
+                    <button class="icon-btn" id="pauseBtn" title="Pause Game">
+                        <i class="fas fa-pause"></i>
+                    </button>
+                    <button class="icon-btn" id="muteBtn" title="Toggle Sound">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                    <button class="icon-btn" id="mainMenuBtn" title="Exit">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="game-grid" id="gameGrid">
+                <!-- Cards will be generated here -->
+            </div>
+        </div>
+
+    </div>
+
+    <!-- GAME OVER MODAL -->
+    <div class="modal-overlay" id="gameOverModal">
+        <div class="glass-panel modal-content">
+            <i class="fas fa-trophy modal-icon"></i>
+            <h2 class="modal-title">Victory!</h2>
+            <p class="subtitle">You've mastered this level!</p>
+
+            <div class="score-grid">
+                <div class="stat-box">
+                    <span class="stat-label">Final Score</span>
+                    <span class="stat-value" id="finalScore">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Time</span>
+                    <span class="stat-value" id="finalTime">0:00</span>
+                </div>
+            </div>
+
+            <div class="stat-box" style="margin-bottom: 20px;">
+                <span class="stat-label">Total Moves</span>
+                <span class="stat-value" id="finalMoves">0</span>
+            </div>
+
+            <button id="playAgainBtn" class="btn-primary">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Game Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
