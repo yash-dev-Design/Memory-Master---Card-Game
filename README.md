@@ -1,92 +1,152 @@
-# 🎬 Royz MM – Entertainment & Media Streaming Platform
+# 🧠 Memory Master – Interactive Mind Card Memory Game
 
 ![Status](https://img.shields.io/badge/Status-Live-success)
+![Game](https://img.shields.io/badge/Type-Memory%20Game-purple)
 ![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-blue)
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-success)
-![Project](https://img.shields.io/badge/Project-Entertainment%20Platform-red)
+![Project](https://img.shields.io/badge/Category-Brain%20Training-green)
 
-A modern entertainment platform designed to provide users with an engaging media discovery experience. Royz MM combines sleek UI design, dynamic content presentation, and responsive layouts to create a professional streaming-inspired web application.
+An engaging memory card game designed to improve concentration, focus, pattern recognition, and cognitive skills through interactive gameplay. Memory Master challenges players to match pairs of cards while testing their short-term memory and mental agility in a fun and visually appealing environment.
 
 ---
 
-## 🌐 Live Demo
+# 🌐 Live Demo
 
 🔗 https://royz-mm.netlify.app/
 
 ---
 
-# 📌 Project Overview
+# 🧠 About The Project
 
-Royz MM is an entertainment-focused web platform that showcases movies, shows, and media content through an immersive user interface inspired by modern streaming services.
+Memory Master is a browser-based card matching game built to provide both entertainment and mental exercise.
 
-The platform focuses on:
+The game encourages players to:
 
-- Premium entertainment experience
-- Modern media browsing
-- Clean UI/UX design
-- Responsive layouts
-- Interactive content discovery
-- Fast performance
+- Improve memory retention
+- Enhance concentration
+- Strengthen cognitive skills
+- Practice pattern recognition
+- Develop faster decision-making abilities
+
+The objective is simple:
+
+> Flip cards, remember their positions, and match all pairs using the fewest possible moves.
+
+---
+
+# 🎮 Gameplay
+
+### Step 1
+
+Start the game.
+
+### Step 2
+
+Flip two cards.
+
+### Step 3
+
+Remember card positions.
+
+### Step 4
+
+Match identical card pairs.
+
+### Step 5
+
+Clear the board and achieve the best score.
 
 ---
 
 # ✨ Features
 
-## 🎥 Media Showcase
+## 🃏 Interactive Card Matching
 
-- Featured movies and shows
-- Dynamic content sections
-- Interactive browsing experience
-- Modern content cards
+- Dynamic card flipping
+- Pair matching system
+- Smooth gameplay
+- Instant feedback
 
-## 🔍 Content Discovery
+## 🧠 Brain Training Experience
 
-- Organized categories
-- Trending content sections
-- Easy navigation
-- User-friendly layouts
+- Memory enhancement
+- Focus improvement
+- Pattern recognition
+- Cognitive exercise
 
-## 🎨 Modern Streaming UI
+## 🎯 Score Tracking
 
-- Premium design language
-- Cinematic visuals
-- Professional typography
-- Dark-themed entertainment aesthetics
+- Move counting
+- Performance evaluation
+- Challenge-based gameplay
+- Replayability
+
+## ⚡ Smooth Animations
+
+- Card flip effects
+- Interactive transitions
+- Responsive interactions
+- Modern UI experience
 
 ## 📱 Fully Responsive
 
-- Mobile-first design
+- Mobile support
 - Tablet optimization
-- Desktop support
-- Seamless cross-device experience
+- Desktop compatibility
+- Cross-browser functionality
+
+---
+
+# 🎨 Design Highlights
+
+### Modern Game UI
+
+- Clean card layouts
+- Attractive visual design
+- Interactive animations
+- User-friendly gameplay
+
+### Player Experience
+
+- Easy to learn
+- Challenging to master
+- Engaging interactions
+- Fast-paced entertainment
 
 ---
 
 # 🛠 Tech Stack
 
-### Frontend
+## Frontend
 
-- HTML5
-- CSS3
-- JavaScript (ES6)
+```text
+HTML5
+CSS3
+JavaScript (ES6)
+```
 
-### Design Technologies
+## Design Technologies
 
-- CSS Flexbox
-- CSS Grid
-- Responsive Design
-- Modern UI Components
+```text
+CSS Animations
+CSS Grid
+Flexbox
+Responsive Design
+Interactive UI Components
+```
 
-### Deployment
+## Deployment
 
-- Netlify
+```text
+Netlify
+```
 
 ---
 
 # 📂 Project Structure
 
 ```bash
-Royz-MM/
+Memory-Master/
 │
 ├── index.html
 ├── css/
@@ -96,10 +156,10 @@ Royz-MM/
 │   └── script.js
 │
 ├── assets/
-│   ├── posters/
-│   ├── banners/
+│   ├── cards/
+│   ├── images/
 │   ├── icons/
-│   └── images/
+│   └── sounds/
 │
 └── README.md
 ```
@@ -111,13 +171,13 @@ Royz-MM/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/Royz-MM.git
+git clone https://github.com/yourusername/Memory-Master.git
 ```
 
 ## Navigate Into Project
 
 ```bash
-cd Royz-MM
+cd Memory-Master
 ```
 
 ## Run Locally
@@ -128,66 +188,60 @@ Open:
 index.html
 ```
 
-Or launch with VS Code Live Server.
-
----
-
-# 🎯 Project Goals
-
-This project was built to:
-
-- Create a streaming-inspired platform
-- Improve frontend development skills
-- Practice modern UI design principles
-- Enhance responsive design techniques
-- Build a portfolio-quality entertainment project
+Or use VS Code Live Server.
 
 ---
 
 # 🔥 Core Functionalities
 
-### 🎬 Featured Content
+### 🃏 Card Matching System
 
-- Highlight trending media
-- Showcase popular entertainment
-- Interactive content layouts
-- Engaging visual presentation
+- Flip cards
+- Match pairs
+- Dynamic game state
+- Interactive logic
 
-### 📂 Content Categories
+### 🎯 Score Tracking
 
-- Organized browsing sections
-- Easy content navigation
-- Structured media discovery
-- Modern card layouts
+- Move counter
+- Progress tracking
+- Performance analysis
+- Completion monitoring
 
-### ⚡ Smooth User Experience
+### 🧠 Memory Challenges
 
-- Fast page rendering
-- Clean interactions
-- Responsive transitions
-- Optimized performance
+- Visual memory testing
+- Pattern recognition
+- Concentration exercises
+- Brain training gameplay
 
-### 📱 Responsive Design
+### 📱 Responsive Experience
 
-- Mobile optimized
-- Tablet friendly
-- Desktop ready
-- Adaptive layouts
+- Mobile-friendly design
+- Tablet support
+- Desktop optimization
+- Smooth interactions
 
 ---
 
 # 📸 Screenshots
 
-## Homepage
+## Game Board
 
 ```md
-![Homepage](screenshots/homepage.png)
+![Game Board](screenshots/game-board.png)
 ```
 
-## Featured Movies
+## Active Gameplay
 
 ```md
-![Movies](screenshots/movies.png)
+![Gameplay](screenshots/gameplay.png)
+```
+
+## Winning Screen
+
+```md
+![Victory](screenshots/victory.png)
 ```
 
 ## Mobile View
@@ -198,41 +252,66 @@ This project was built to:
 
 ---
 
-# 🚀 Future Enhancements
+# 🎯 Project Goals
 
-- Movie search functionality
-- API integration
-- User authentication
-- Watchlist feature
-- Favorites system
-- Video trailers
-- Personalized recommendations
+This project was built to:
+
+- Create an engaging browser game
+- Practice JavaScript game logic
+- Improve frontend development skills
+- Build interactive UI experiences
+- Develop a portfolio-quality gaming project
 
 ---
 
-# 🎨 Highlights
+# 🚀 Future Enhancements
 
-✅ Streaming Platform UI
+- Multiple difficulty levels
+- Timer mode
+- Global leaderboard
+- Achievement system
+- Multiplayer challenges
+- Sound effects
+- Theme customization
+- Daily memory challenges
 
-✅ Modern Entertainment Design
+---
 
-✅ Responsive Layouts
+# 🎓 Learning Outcomes
 
-✅ Interactive Content Sections
+Through this project:
+
+- Improved JavaScript logic development
+- Learned game state management
+- Practiced DOM manipulation
+- Enhanced UI animation skills
+- Built a complete browser-based game
+
+---
+
+# ⭐ Highlights
+
+✅ Interactive Memory Game
+
+✅ Brain Training Experience
+
+✅ Responsive Design
+
+✅ Smooth Animations
+
+✅ Cognitive Skill Development
 
 ✅ Portfolio-Ready Project
 
 ---
 
-# 📈 Learning Outcomes
+# 🏆 Benefits Of Playing
 
-Through this project:
-
-- Improved frontend architecture skills
-- Practiced responsive UI development
-- Enhanced visual design abilities
-- Learned entertainment platform layouts
-- Built a professional media showcase
+- Improves memory retention
+- Enhances concentration
+- Develops pattern recognition
+- Boosts cognitive performance
+- Provides fun mental exercise
 
 ---
 
@@ -240,7 +319,7 @@ Through this project:
 
 ## Mohammed Mastan Vali Yash
 
-Frontend Developer • Full Stack Developer • UI/UX Designer • AI Automation Engineer
+**Frontend Developer • Full Stack Developer • UI/UX Designer • AI Automation Engineer**
 
 🌐 Portfolio  
 https://mmvyash.netlify.app/
@@ -253,24 +332,24 @@ https://github.com/MMVYASH
 
 ---
 
-# 🤝 Contributing
-
-Contributions, ideas, and feature requests are welcome.
-
-Feel free to fork the repository and submit pull requests.
-
----
-
 # ⭐ Show Your Support
 
-If you found this project useful:
+If you enjoyed the game:
 
 ⭐ Star the repository
 
-🍴 Fork the repository
+🍴 Fork the project
 
-📢 Share it with others
+📢 Share it with friends
+
+🧠 Challenge others to beat your score
 
 ---
 
-## Made with ❤️ by Yash Royz
+# 🧠 Train Your Mind, One Card At A Time
+
+Designed and Developed by
+
+## Mohammed Mastan Vali Yash
+
+### Memory • Focus • Fun 🎮
